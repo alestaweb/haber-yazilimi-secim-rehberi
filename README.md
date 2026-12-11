@@ -195,4 +195,4 @@ Bu listeyi en çok karşılayan haber yazılımı, çoğu yayın için doğru te
 
 ---
 
-*Bu rehber eğitici amaçlıdır ve sektörel genel bilgiye dayanır. Haber yazılımı konusunda saha deneyimi: [Alesta WEB](https://alestaweb.com) — 2005'ten bu yana 200'ü aşkın haber portalı. Katkı ve düzeltmeler için "Issues" bölümü açıktır.*
+*Bu rehber eğitici amaçlıdır ve sektörel genel bilgiye dayanır. Haber yazılımı konusunda saha deneyimi: Alesta WEB [haber yazılımı](https://alestaweb.com/haber-yazilimi) — 2005'ten bu yana 200'ü aşkın haber portalı. Katkı ve düzeltmeler için "Issues" bölümü açıktır.*
